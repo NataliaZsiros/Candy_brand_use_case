@@ -1,0 +1,17 @@
+[project]
+name = "candy-brand-case-study"
+version = "0.1.0"
+description = "Python data analysis project"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas",
+    "numpy",
+    "ipykernel",
+    "jupyter",
+    "scipy",
+    "matplotlib",
+    "seaborn"
+]
+
+[tool.setuptools]
+py-modules = []
